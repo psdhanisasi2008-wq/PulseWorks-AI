@@ -1,0 +1,15 @@
+name: This is my CI file
+on:
+  push:
+    branches:
+      -main
+
+jobs:
+  sample-test:
+    runs-on: ubuntu-latest     
+    steps:
+     -name:I need to print something
+       run: echo 'I am printing it via the github actions'
+     steps:
+      -name:I can make CI checks
+        run:echo'I am running the tests via the github actions'
