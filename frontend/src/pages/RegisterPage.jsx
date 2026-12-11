@@ -25,7 +25,7 @@ function RegisterPage() {
 
     setLoading(true);
 
-    fetch("http://localhost:5000/api/auth/signup", {
+    fetch("https://pulseworks-ai-obv7.onrender.com/api/auth/signup", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

@@ -24,7 +24,7 @@ function RegisterForm() {
     setMessage("");
     setLoading(true);
 
-    fetch("http://localhost:5000/api/auth/register", {
+    fetch("https://pulseworks-ai-obv7.onrender.com/api/auth/register", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

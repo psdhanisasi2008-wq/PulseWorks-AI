@@ -26,7 +26,7 @@ function LoginForm() {
     setMessage("");
     setLoading(true);
 
-    fetch("http://localhost:5000/api/auth/login", {
+    fetch("https://pulseworks-ai-obv7.onrender.com/api/auth/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

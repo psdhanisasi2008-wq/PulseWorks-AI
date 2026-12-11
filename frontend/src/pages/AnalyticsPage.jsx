@@ -4,7 +4,7 @@ function AnalyticsPage() {
   const [tasks, setTasks] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/tasks")
+    fetch("https://pulseworks-ai-obv7.onrender.com/api/tasks")
       .then((res) => res.json())
       .then((data) => setTasks(Array.isArray(data) ? data : data.tasks || []))
       .catch((error) => console.error(error));

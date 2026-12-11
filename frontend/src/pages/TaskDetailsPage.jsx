@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://pulseworks-ai-obv7.onrender.com/api/tasks";
 
 function TaskDetailPage() {
   const { id } = useParams();
